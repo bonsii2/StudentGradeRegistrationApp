@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Mobileappproject" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Force light theme colors even in night mode -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="android:colorBackground">@color/white</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+    </style>
+</resources>

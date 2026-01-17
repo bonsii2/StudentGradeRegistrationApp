@@ -1,0 +1,14 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Modern Palette -->
+    <color name="primary">#4F46E5</color> <!-- Indigo 600 -->
+    <color name="primary_variant">#3730A3</color> <!-- Indigo 800 -->
+    <color name="secondary">#EC4899</color> <!-- Pink 500 -->
+    <color name="background">#FFFFFF</color> <!-- Gray 100 -->
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1F2937</color> <!-- Gray 900 -->
+    <color name="text_secondary">#6B7280</color> <!-- Gray 500 -->
+    <color name="error">#EF4444</color> <!-- Red 500 -->
+</resources>
